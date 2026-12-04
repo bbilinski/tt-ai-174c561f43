@@ -204,6 +204,13 @@
 @keyframes kbZoom{0%{transform:scale(1)}100%{transform:scale(1.12) translate3d(-2%,1%,0)}}
 @media (prefers-reduced-motion:reduce){.pan__win img{animation:none!important;transition:none!important}}
 
+.at-bi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:10px}
+.at-bi>div{padding:18px 20px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(180deg,#fff,#f7f5ff)}
+.at-bi span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#5b2be0;font-weight:700}
+.at-bi b{display:block;font-size:24px;font-weight:800;margin:8px 0 4px;color:#16161d}.at-bi b code{font-size:19px}
+.at-bi em{font-style:normal;font-size:14px;color:var(--muted)}
+.hubvid--big{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center}.hubvid--big .live{white-space:normal;flex-wrap:wrap;row-gap:4px}.hubvid--big .live__k{flex-basis:calc(100% - 24px)}.hubvid--big .live__t{white-space:nowrap;flex:0 1 auto;font-size:16px}.hubvid--big .live svg{display:none}.hubvid--big .ai-k,.hubvid--big .hubvid__txt>.block__sub{display:none}.hubvid--big .hv-chips{margin-top:0}
+
 /* live looks */
 .lv-ag{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px;padding:12px 16px;border-radius:12px;background:var(--ai-soft);font-size:14px;color:#3a3d4a}
 .lv-ag code{font-weight:700;color:#2b1a6e;background:#fff;padding:3px 8px;border-radius:6px}
